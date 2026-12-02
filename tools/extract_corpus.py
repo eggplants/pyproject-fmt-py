@@ -32,8 +32,8 @@ if TYPE_CHECKING:
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tests"))
 
-import corpus  # noqa: E402  # ty: ignore[unresolved-import]
-import profiles  # noqa: E402  # ty: ignore[unresolved-import]
+import corpus  # noqa: E402  # ty: ignore[import-not-found]
+import profiles  # noqa: E402  # ty: ignore[import-not-found]
 
 DEFAULT_RUST_TESTS = REPO.parent / "toml-fmt" / "pyproject-fmt" / "rust" / "tests"
 

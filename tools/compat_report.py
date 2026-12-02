@@ -37,8 +37,8 @@ class Formatter(Protocol):
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tests"))
 
-import corpus  # noqa: E402  # ty: ignore[unresolved-import]
-import profiles  # noqa: E402  # ty: ignore[unresolved-import]
+import corpus  # noqa: E402  # ty: ignore[import-not-found]
+import profiles  # noqa: E402  # ty: ignore[import-not-found]
 
 from pyproject_fmt_py import FormatError, Settings, format_toml  # noqa: E402
 
