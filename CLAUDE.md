@@ -37,8 +37,14 @@ mise run compat                        # report where this and the reference dif
 mise run build                         # build sdist + wheel
 mise run docs                          # pdoc API docs into ./docs
 mise run pinup                         # update the pinned action/image digests
+mise run renovate-validate             # check .github/renovate.json
+mise run renovate-dry-run              # report what Renovate would raise, changing nothing
 mise run build-binary                  # PyInstaller standalone binary into ./dist
 ```
+
+Renovate (`.github/renovate.json`) raises the action and image digests, the tools in
+`mise.toml` and `uv.lock` once a month. The tool versions in `mise.toml` are exact for its
+sake: it leaves a tool set to `latest` alone.
 
 The reference ships a `pyproject-fmt` console script of the same name as this project's, so it is
 never installed into `.venv`: `mise run compat` and `mise run corpus` put it in a throwaway
