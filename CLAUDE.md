@@ -36,7 +36,6 @@ mise run corpus                        # regenerate the golden corpus from the r
 mise run compat                        # report where this and the reference differ
 mise run build                         # build sdist + wheel
 mise run docs                          # pdoc API docs into ./docs
-mise run pinup                         # update the pinned action/image digests
 mise run build-binary                  # PyInstaller standalone binary into ./dist
 ```
 
