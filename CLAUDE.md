@@ -37,8 +37,6 @@ mise run compat                        # report where this and the reference dif
 mise run build                         # build sdist + wheel
 mise run docs                          # pdoc API docs into ./docs
 mise run pinup                         # update the pinned action/image digests
-mise run renovate-validate             # check .github/renovate.json
-mise run renovate-dry-run              # report what Renovate would raise, changing nothing
 mise run build-binary                  # PyInstaller standalone binary into ./dist
 ```
 
